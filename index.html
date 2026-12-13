@@ -422,7 +422,7 @@ label.f{display:block;margin-top:12px;font-size:.9rem;color:var(--mu)}label.f>*{
 /* ============ CONFIGURAÇÃO (edite aqui) ============ */
 const WHATS = '5511941899139';                         // WhatsApp da pizzaria (DDI+DDD+número)
 const HOURS = 'Funcionamento: terça a domingo, das 18h às 23h30'; // horário de funcionamento
-const MAPA  = 'Pizzaria Do Walmir, Santa Isabel, SP';      // endereço ou nome do local no Google Maps (alimenta o mapa e o botão Rotas)
+const MAPA  = '-23.3103573,-46.2283127';                   // local da pizzaria no Google Maps: coordenadas (como aqui), endereço ou nome. Alimenta o mapa e o botão Rotas
 const PASS  = '1234';                                  // senha de demonstração do painel
 const LEGAL = '';                                      // Razão social, CNPJ e endereço da loja (aparece no rodapé quando preenchido)
 const BORD_PRICE = 15;                                 // valor da borda recheada
@@ -517,7 +517,7 @@ $('#hours').textContent = HOURS; if(LEGAL){ $('#legal').textContent=LEGAL; $('#l
 $('#wa').href = 'https://wa.me/'+WHATS+'?text='+encodeURIComponent('Olá! Vim pelo site da Veneza.Jr.');
 /* Seção "Bateu a fome?": mapa, rotas e contato (tudo vem das constantes lá do topo) */
 { const q = encodeURIComponent(MAPA);
-  $('#fomeMap').src = 'https://www.google.com/maps?q='+q+'&hl=pt-BR&z=16&output=embed';
+  $('#fomeMap').src = 'https://www.google.com/maps?q='+q+'&hl=pt-BR&z=17&output=embed';
   $('#fomeRota').href = $('#fomeRota2').href = 'https://www.google.com/maps/dir/?api=1&destination='+q;
   $('#fomeHora').textContent = HOURS.replace(/^Funcionamento:\s*/i,'').replace(/^./,c=>c.toUpperCase());
   const d = WHATS.replace(/\D/g,'').replace(/^55(?=\d{10,11}$)/,'');
