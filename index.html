@@ -10,7 +10,7 @@
 <meta property="og:title" content="Veneza.Jr Pizzaria Delivery"><meta property="og:description" content="Pizza quentinha, fome resolvida. Peça pelo site."><meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍕%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600;1,800&family=Inter:wght@400;500;600;700&family=Bebas+Neue&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ===== Tokens ===== */
 :root{--bg:#0F0F0F;--bg2:#181818;--bg3:#222;--tx:#F5F5F5;--mu:#A3A3A3;--or:#FF6B00;--ln:#2c2c2c;--tomato:#D63A22;--amber:#FFB22E;--basil:#8CC152;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -305,6 +305,31 @@ label.f{display:block;margin-top:12px;font-size:.9rem;color:var(--mu)}label.f>*{
 @media(max-width:600px){.wz .sc.on{animation:stepin .24s ease-out}#ov[data-dir=b] .wz .sc.on{animation-name:stepinb}.sheet{animation:upm .3s cubic-bezier(.2,.8,.2,1)}#ov.out .sheet{animation:downm .2s ease-in forwards}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-iteration-count:1!important}.fita,.wa,.live i{animation:none!important}
 @keyframes up{from{opacity:0}}@keyframes down{to{opacity:0}}@keyframes upm{from{opacity:0}}@keyframes downm{to{opacity:0}}@keyframes stepin{from{opacity:0}}@keyframes stepinb{from{opacity:0}}@keyframes cardin{from{opacity:0}}@keyframes nfade{from{opacity:0}}}
+
+/* ===== Bateu a fome? (rotas + mapa) ===== */
+#fome{position:relative;overflow:hidden;padding:84px 0 92px;color:#FFF1DC;font-family:Outfit,Inter,system-ui,sans-serif;background:linear-gradient(135deg,#E5381A,#C32913 60%,#B5230F)}
+#fome .ano{position:absolute;top:-6%;right:2%;font:400 clamp(12rem,26vw,24rem)/1 'Bebas Neue',Impact,sans-serif;color:rgba(255,255,255,.08);pointer-events:none;user-select:none}
+.fome-g{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.fome-t h2{font:400 clamp(3rem,6.2vw,5rem)/.95 'Bebas Neue',Impact,sans-serif;text-wrap:balance;letter-spacing:.01em;text-transform:uppercase;color:#FFF1DC;margin:0}
+.fome-t h2 span{color:#FFC72C}
+.fome-t p{max-width:27rem;margin:22px 0 28px;font-weight:500;font-size:1.08rem;line-height:1.6;color:#FFE6CC}
+.rota{display:inline-flex;align-items:center;justify-content:center;line-height:1;gap:.6rem;background:#FFC72C;color:#3B1006;font:700 1.08rem Outfit,Inter,sans-serif;padding:.95rem 2.1rem;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(255,199,44,.3);transition:transform .2s,filter .2s}
+.rota svg{display:block;width:22px;height:22px;flex:none}
+.rota:hover,.como:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.rota:focus-visible,.como:focus-visible{outline:3px solid #FFF1DC;outline-offset:3px}
+.fome-t .fome-av{max-width:27rem;margin:22px 0 0;padding:12px 16px;border-left:4px solid #FFC72C;border-radius:4px 12px 12px 4px;background:rgba(60,8,0,.28);font-size:.98rem;line-height:1.5;color:#FFF1DC}
+.fome-av b{color:#FFC72C}
+.fome-i{display:flex;gap:18px 40px;flex-wrap:wrap;margin:34px 0 0;padding-top:20px;border-top:1px solid rgba(255,241,220,.28);max-width:36rem}
+.fome-i dt{font:700 .72rem Outfit,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#FFC72C}
+.fome-i dd{margin:3px 0 0;font:700 1.12rem Outfit,sans-serif}
+.fome-m{position:relative;height:350px;border:4px solid #FFC72C;border-radius:24px;overflow:hidden;background:#EDE6DA;box-shadow:12px 12px 0 rgba(60,8,0,.35)}
+.fome-m iframe{display:block;width:100%;height:100%;border:0}
+.como{position:absolute;left:16px;bottom:30px;background:#FFC72C;color:#3B1006;font:700 1.05rem Outfit,Inter,sans-serif;padding:.65rem 1.3rem;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.28);transition:transform .2s,filter .2s}
+@media(max-width:860px){.fome-g{grid-template-columns:1fr;gap:40px}.fome-m{height:320px}}
+@media(max-width:600px){#fome{padding:56px 0 64px}.fome-t p{font-size:1rem}.fome-m{height:290px;box-shadow:8px 8px 0 rgba(60,8,0,.35)}.fome-i dd{font-size:1.02rem}}
+@media(prefers-reduced-motion:reduce){.rota,.como{transition:none}.rota:hover,.como:hover{transform:none}}
+/* Peça em 3 passos (celular/tablet, passos empilhados): sem barra nos passos 2 e 3 e mais espaço entre eles */
+@media(max-width:860px){.molho .steps{gap:30px}.molho .steps div:nth-child(n+2){border-top:0;padding-top:0}}
 </style>
 </head>
 <body>
@@ -362,8 +387,23 @@ label.f{display:block;margin-top:12px;font-size:.9rem;color:var(--mu)}label.f>*{
     <div><h3>3. Receba</h3><p>Confirmamos com você e o pedido sai do forno direto para a sua porta.</p></div>
   </div>
 </div></section>
-</main>
 <div class="fita r" aria-hidden="true"></div>
+<!-- ===== Bateu a fome? (localização e rotas) ===== -->
+<section id="fome"><span class="ano" aria-hidden="true">2001</span><div class="wrap fome-g">
+  <div class="fome-t">
+    <h2>Ficou em dúvida de <span>como chegar?</span></h2>
+    <p>Toque em Rotas e veja o melhor caminho até a gente no Google Maps.</p>
+    <a class="rota" id="fomeRota" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l9.5 9.5-9.5 9.5L2.5 12z"/><path d="M9 15v-3a2 2 0 0 1 2-2h4.5"/><path d="M13.5 8l2.5 2-2.5 2"/></svg>Rotas</a>
+    <div class="fome-av"><b>Atenção:</b> trabalhamos somente com entrega. Não temos atendimento no local.</div>
+    <dl class="fome-i"><div><dt>Horário</dt><dd id="fomeHora"></dd></div><div><dt>Telefone</dt><dd id="fomeFone"></dd></div></dl>
+  </div>
+  <div class="fome-m">
+    <iframe id="fomeMap" title="Mapa com a localização da pizzaria" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <a class="como" id="fomeRota2" target="_blank" rel="noopener">Como chegar</a>
+  </div>
+</div></section>
+</main>
+<div class="fita" aria-hidden="true"></div>
 <footer><div class="wrap">
   <div><div class="logo">Veneza<span>.Jr</span></div><p id="hours" style="margin:8px 0 0"></p>
   <p class="sm" style="margin:4px 0 0">A taxa de entrega varia por bairro: consulte pelo WhatsApp antes de pedir.</p><p class="sm" id="legal" style="margin:4px 0 0" hidden></p></div>
@@ -382,6 +422,7 @@ label.f{display:block;margin-top:12px;font-size:.9rem;color:var(--mu)}label.f>*{
 /* ============ CONFIGURAÇÃO (edite aqui) ============ */
 const WHATS = '5511941899139';                         // WhatsApp da pizzaria (DDI+DDD+número)
 const HOURS = 'Funcionamento: terça a domingo, das 18h às 23h30'; // horário de funcionamento
+const MAPA  = 'Pizzaria Do Walmir, Santa Isabel, SP';      // endereço ou nome do local no Google Maps (alimenta o mapa e o botão Rotas)
 const PASS  = '1234';                                  // senha de demonstração do painel
 const LEGAL = '';                                      // Razão social, CNPJ e endereço da loja (aparece no rodapé quando preenchido)
 const BORD_PRICE = 15;                                 // valor da borda recheada
@@ -474,6 +515,13 @@ function beep(){ // alerta sonoro do painel
 /* ============ Cardápio ============ */
 $('#hours').textContent = HOURS; if(LEGAL){ $('#legal').textContent=LEGAL; $('#legal').hidden=false; }
 $('#wa').href = 'https://wa.me/'+WHATS+'?text='+encodeURIComponent('Olá! Vim pelo site da Veneza.Jr.');
+/* Seção "Bateu a fome?": mapa, rotas e contato (tudo vem das constantes lá do topo) */
+{ const q = encodeURIComponent(MAPA);
+  $('#fomeMap').src = 'https://www.google.com/maps?q='+q+'&hl=pt-BR&z=16&output=embed';
+  $('#fomeRota').href = $('#fomeRota2').href = 'https://www.google.com/maps/dir/?api=1&destination='+q;
+  $('#fomeHora').textContent = HOURS.replace(/^Funcionamento:\s*/i,'').replace(/^./,c=>c.toUpperCase());
+  const d = WHATS.replace(/\D/g,'').replace(/^55(?=\d{10,11}$)/,'');
+  $('#fomeFone').textContent = d.length===11 ? `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}` : d.length===10 ? `(${d.slice(0,2)}) ${d.slice(2,6)}-${d.slice(6)}` : WHATS; }
 const minP = k => Math.min(...[...SAL,...DOC].map(p => p[k]));
 $('#fb').textContent = money(minP('b')); $('#fg').textContent = money(minP('g'));
 /* Subseções das salgadas: [categoria, [sabores]] */
